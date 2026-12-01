@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "version": 1,
- "date": "2026-12-01",
+ "version": 2,
+ "date": "2026-12-02",
  "file": "data.json",
- "size": 351683,
- "sha256": "6788f9417a1eb8aee49a1b22759464eb51b1da1dbf46b1b43f976af37b939f28"
+ "size": 351832,
+ "sha256": "324ace11002b6af8faf11b762709f9087d172ef72ce7760f4655939cb4e708ee"
 }
